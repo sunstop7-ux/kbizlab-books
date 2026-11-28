@@ -1,0 +1,50 @@
+# robots.txt — KbizLab 강민수 기업성장연구소 (저서·체크리스트 랜딩)
+# GitHub Pages 프로젝트 경로라 도메인 루트(sunstop7-ux.github.io/robots.txt)에는 적용되지 않습니다.
+# 검색·AI 답변 엔진의 수집과 인용을 허용합니다.
+
+User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# Google / Gemini
+User-agent: Googlebot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft / Bing / Copilot
+User-agent: Bingbot
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# 네이버 / 다음
+User-agent: Yeti
+Allow: /
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://sunstop7-ux.github.io/kbizlab-books/sitemap.xml
