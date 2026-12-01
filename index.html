@@ -482,7 +482,10 @@
 <meta property="og:title" content="강민수 저서 12권(부크크·유페이퍼 판매) · 무료 실무 체크리스트 | KbizLab 강민수 기업성장연구소">
 <meta property="og:description" content="저서 12권은 부크크·유페이퍼에서 판매. 무료로 공개하는 것은 실무 체크리스트 5종입니다. 심화 강의 자료는 수강생·구매 독자·구독자 인증 후 안내.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b3b2e'/%3E%3Ctext x='50' y='68' font-size='52' font-family='sans-serif' font-weight='700' fill='%23e8c88a' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <style>
   :root{
     --ink:#10231d; --ink-soft:#41544a; --ink-mute:#6b7d73;
@@ -506,7 +509,7 @@
   .site-head{position:sticky;top:0;z-index:20;background:rgba(11,59,46,.97);color:#f4efe2;border-bottom:2px solid var(--gold);backdrop-filter:blur(6px)}
   .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
   .brand{display:flex;align-items:center;gap:10px;min-width:0}
-  .brand-mark{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:linear-gradient(160deg,var(--gold-soft),var(--gold));color:#0b3b2e;font-weight:800;display:grid;place-items:center;font-size:17px}
+  .brand-logo{display:block;height:26px;width:auto;flex:0 0 auto}
   .brand-text strong{display:block;font-size:14.5px;letter-spacing:.2px}
   .brand-text span{display:block;font-size:11px;color:#c8d6cd;letter-spacing:.4px}
   .head-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
@@ -641,6 +644,7 @@
   .stats span{font-size:12px;color:#c9d8ce}
 
   /* footer */
+  .foot-logo{display:block;height:38px;width:auto;margin-bottom:10px}
   footer{background:#081f19;color:#b9cbc1;padding:34px 0 40px;font-size:12.5px}
   footer .row{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
   footer strong{color:#e9e1cd}
@@ -757,9 +761,9 @@
 
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="#top">
-      <span class="brand-mark">K</span>
-      <span class="brand-text"><strong>강민수 기업성장연구소</strong><span>KbizLab · 법인경영 · 가업승계</span></span>
+    <a class="brand" href="#top" aria-label="KbizLab 강민수 기업성장연구소 저서">
+      <img class="brand-logo" src="assets/kbizlab-logo-dark.png" width="92" height="26" alt="KbizLab">
+      <span class="brand-text"><span>강민수 기업성장연구소 · 저서 12권</span></span>
     </a>
     <nav class="head-links">
       <a href="#books">저서 12권</a>
@@ -1285,7 +1289,8 @@
   <div class="wrap">
     <div class="row">
       <div>
-        <strong>KbizLab 강민수 기업성장연구소</strong>
+        <img class="foot-logo" src="assets/kbizlab-logo.png" width="150" height="42" alt="KbizLab 강민수 기업성장연구소">
+        <p><strong>강민수 기업성장연구소</strong></p>
         <p>서울 서초구 반포대로 59 선흥빌딩 6층</p>
         <p>010-8353-6477 · sunstop7@gmail.com</p>
       </div>
